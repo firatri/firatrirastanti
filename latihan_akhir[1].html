@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Toko online sunscreen berkualitas untuk melindungi kulit dari sinar UV.">
+    <title>SunCare - Penjagaan Kulit dengan Sunscreen Terbaik</title>
+    <style>
+        /* Reset beberapa gaya default */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Tampilan umum */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px 0;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        header nav ul {
+            list-style: none;
+        }
+
+        header nav ul li {
+            display: inline;
+            margin-left: 20px;
+        }
+
+        header nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        header nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        #hero {
+            background: url('hero-bg.jpg') no-repeat center center/cover;
+            color: #fff;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        #hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        #hero .cta-button {
+            background-color: #ff5722;
+            color: #fff;
+            padding: 15px 30px;
+            font-size: 1rem;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        #hero .cta-button:hover {
+            background-color: #e64a19;
+        }
+
+        /* Produk Section */
+        #produk {
+            background-color: #fff;
+            padding: 40px 0;
+        }
+
+        #produk .container {
+            text-align: center;
+        }
+
+        #produk h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .produk-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .produk-item {
+            background-color: #f9f9f9;
+            padding: 20px;
+            width: 30%;
+            text-align: center;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .produk-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .produk-item h3 {
+            font-size: 1.5rem;
+            margin-top: 15px;
+        }
+
+        .produk-item p {
+            font-size: 1rem;
+            margin: 10px 0;
+        }
+
+        .produk-item .harga {
+            font-size: 1.2rem;
+            color: #ff5722;
+        }
+
+        .produk-item .btn-beli {
+            background-color: #ff5722;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .produk-item .btn-beli:hover {
+            background-color: #e64a19;
+        }
+
+        /* Tentang Section */
+        #tentang {
+            background-color: #f4f4f4;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        #tentang h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        #tentang p {
+            font-size: 1.2rem;
+            width: 70%;
+            margin: 0 auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>SunCare</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#">Produk</a></li>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Proteksi Kulit Anda dengan Sunscreen Berkualitas</h2>
+            <p>Perlindungan maksimal dari sinar UV dengan produk sunscreen terbaik yang aman untuk semua jenis kulit.</p>
+            <a href="#produk" class="cta-button">Lihat Produk</a>
+        </div>
+    </section>
+
+    <section id="produk">
+        <div class="container">
+            <h2>Produk Sunscreen Kami</h2>
+            <div class="produk-list">
+                <!-- Produk 1 -->
+                <div class="produk-item">
+                    <img src="gambar1.jpg" alt="Sunscreen SPF 50">
+                    <h3>Sunscreen SPF 50</h3>
+                    <p>Perlindungan ekstra untuk kulit Anda dengan SPF 50. Cocok untuk aktivitas outdoor.</p>
+                    <p class="harga">Rp 52.000</p>
+                    <a href="#" class="btn-beli">Beli Sekarang</a>
+                </div>
+                <!-- Produk 2 -->
+                <div class="produk-item">
+                    <img src="gambar2.jpg" alt="Sunscreen SPF 30">
+                    <h3>Sunscreen SPF 30</h3>
+                    <p>Melindungi kulit dari paparan sinar matahari dengan SPF 30, ideal untuk kegiatan sehari-hari.</p>
+                    <p class="harga">Rp 39.200</p>
+                    <a href="#" class="btn-beli">Beli Sekarang</a>
+                </div>
+                <!-- Produk 3 -->
+                <div class="produk-item">
+                    <img src="gambar3.jpg" alt="Sunscreen SPF 15">
+                    <h3>Sunscreen SPF 15</h3>
+                    <p>Sunscreen dengan SPF 15 untuk perlindungan ringan. Cocok untuk pemakaian dalam ruangan.</p>
+                    <p class="harga">Rp 21.000</p>
+                    <a href="#" class="btn-beli">Beli Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang">
+        <div class="container">
+            <h2>Tentang SunCare</h2>
+            <p>SunCare adalah merek terpercaya yang menyediakan sunscreen berkualitas tinggi untuk perlindungan maksimal terhadap kulit Anda. Dengan berbagai pilihan SPF, kami memastikan perlindungan optimal untuk semua jenis kulit.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 SunCare. Semua hak dilindungi.</p>
+            <p>Ikuti kami di:</p>
+            <p>
+                <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
